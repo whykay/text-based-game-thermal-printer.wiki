@@ -8,3 +8,5 @@ Hello, this is a small project to print your own adventure game with
 
 * arcade button stand
 * case for the thermal printer  
+
+![](https://live.staticflickr.com/65535/49825749516_5c7cbe207d_z.jpg)
