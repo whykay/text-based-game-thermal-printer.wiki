@@ -9,4 +9,4 @@ Hello, this is a small project to print your own adventure game with
 * arcade button stand
 * case for the thermal printer  
 
-![](https://live.staticflickr.com/65535/49825749516_5c7cbe207d_z.jpg)
+![](https://github.com/whykay/text-based-game-thermal-printer/blob/master/print%20your%20own%20adventure%20game%20flow.jpg?raw=true)
